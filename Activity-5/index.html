@@ -10,7 +10,7 @@
     <section class = "hero">
         <h1>IPL 2026 Ticket Booking</h1>
         <p>Experience The Stadium Energy Live!</p>
-        <a href="#booking" class="hero-btn">Book Tickets</a>
+        <a href="#booking" class="hero-btn" onclick="showToast()">Book Tickets</a>
     </section>
     
     <nav>
@@ -123,7 +123,12 @@
         <br><br>
 
         <label>Phone Number:</label>
-        <input type="tel" placeholder="Enter phone number">
+        <input type="tel" 
+        placeholder="Enter phone number"
+        minlength="10"
+        maxlength = "10
+        pattern = "[0-9]{10}
+        required>
         <br><br>
 
         <input type="submit" value="Book Ticket">

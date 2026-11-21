@@ -10,18 +10,38 @@ JavaScript - Used to make the website more interactive.
 VScode - To write and edit the code.
 GitHub - To upload, manage and maintain the files
 
-# Project structure:
-Web-development
+# project structure:
+Web development
+|____Activity-1
+|    |
+|    |___index.html
+|     
+|____Activity-2
+|      |___index.html
+|      |
+|      |___CSS
+|          |
+|          |___style.css
 |
-|_____index.html
-|
-|_____booking.html
-|
-|_____CSS
+|____Activity-3
 |     |
-|     |___style.css
+|     |___index.html
+|     |
+|     |___booking.html
+|     |
+|     |___CSS
+|         |
+|         |__style.css
 |
-|______JS
-       |
-       |__app.js
-
+|
+|____Activity-5
+      |
+      |__index.html
+      |
+      |___CSS
+      |   |
+      |   |__style.css
+      |
+      |____JS
+         |
+         |___app.js 
